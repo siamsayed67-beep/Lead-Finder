@@ -1,0 +1,10 @@
+# One X search per line. lang:en and -filter:retweets keep it clean.
+"video editor" (hiring OR "looking for" OR need) (ads OR "ad creatives" OR UGC) lang:en -filter:retweets
+"ad creatives" (hiring OR "looking for" OR need) (brand OR ecom OR ecommerce OR DTC) lang:en -filter:retweets
+"creative strategist" (hiring OR "looking for") (ecom OR DTC OR "meta ads") lang:en -filter:retweets
+("meta ads" OR "facebook ads") (creatives OR "ad fatigue") (brand OR founder) lang:en -filter:retweets
+("scale" OR "scaling") "editing team" lang:en -filter:retweets
+"need more creatives" lang:en -filter:retweets
+(supplement OR supplements) (brand OR founder) ("meta ads" OR "facebook ads" OR creatives OR "video ads") lang:en -filter:retweets
+(supplement OR supplements) ("video editor" OR "UGC creator" OR "ad creative") (hiring OR "looking for") lang:en -filter:retweets
+(Shopify OR ecom OR DTC) founder ("meta ads" OR creatives) lang:en -filter:retweets

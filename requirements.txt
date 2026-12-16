@@ -1,0 +1,3 @@
+twscrape
+linkedin-scraper
+openpyxl

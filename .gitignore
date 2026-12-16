@@ -1,0 +1,11 @@
+# NEVER commit: accounts, cookies, sessions, scraped personal data
+accounts.db
+accounts.db-*
+x_account.json
+x_budget.json
+linkedin_session.json
+linkedin_budget.json
+*.csv
+*.xlsx
+.env
+__pycache__/
